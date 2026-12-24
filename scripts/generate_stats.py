@@ -23,6 +23,12 @@ USERNAME = os.environ.get("GITHUB_USERNAME", "PanchamPatil")
 TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 ROOT = Path(__file__).resolve().parent.parent
 STATS_DIR = ROOT / "assets" / "stats"
+README_PATH = ROOT / "README.md"
+
+# Add lowercase repo names here if you want to omit them from the auto-synced README table.
+EXCLUDED_FROM_REPO_INDEX = {USERNAME.lower()}
+AUTO_REPOS_START = "<!-- AUTO-REPOS:START -->"
+AUTO_REPOS_END = "<!-- AUTO-REPOS:END -->"
 
 USER_AGENT = f"{USERNAME}-profile-stats/1.0"
 
@@ -222,8 +228,26 @@ def compute_streaks_and_monthly(days: list[dict[str, Any]]) -> dict[str, Any]:
 
 def collect_stats(username: str) -> dict[str, Any]:
     user = fetch_json(f"https://api.github.com/users/{username}")
-    repos = fetch_json(f"https://api.github.com/users/{username}/repos?per_page=100&type=owner&sort=updated")
+    repos = fetch_json(f"https://api.github.com/users/{username}/repos?per_page=100&type=owner&sort=pushed")
     own_repos = [r for r in repos if not r.get("fork")]
+    own_repos.sort(key=lambda r: r.get("pushed_at") or "", reverse=True)
+
+    repo_index = []
+    for r in own_repos:
+        rname = str(r.get("name", ""))
+        if rname.lower() in EXCLUDED_FROM_REPO_INDEX:
+            continue
+        repo_index.append(
+            {
+                "name": rname,
+                "url": str(r.get("html_url", "")),
+                "description": (r.get("description") or "").strip(),
+                "language": str(r.get("language") or "—"),
+                "stars": int(r.get("stargazers_count", 0)),
+                "forks": int(r.get("forks_count", 0)),
+                "pushed_at": str(r.get("pushed_at") or "")[:10],
+            }
+        )
 
     total_stars = sum(int(r.get("stargazers_count", 0)) for r in own_repos)
     total_forks = sum(int(r.get("forks_count", 0)) for r in own_repos)
@@ -282,6 +306,7 @@ def collect_stats(username: str) -> dict[str, Any]:
         "total_bytes": total_bytes,
         "languages": lang_list,
         "primary_languages": primary_langs,
+        "repos": repo_index,
         "days": contrib["days"],
     }
 
@@ -668,6 +693,50 @@ def render_snake_fallback_svg(data: dict[str, Any], theme_name: str) -> str:
 """
 
 
+def render_auto_repos_markdown(data: dict[str, Any]) -> str:
+    """Build a clean, GitHub-native auto-synced repository index table."""
+    repos = data.get("repos", [])
+    if not repos:
+        return "_No public repositories found yet._"
+
+    lines = [
+        '<h4 align="left"><code>// LIVE PUBLIC REPOSITORY INDEX (AUTO-SYNCED)</code></h4>',
+        "",
+        "| Repository | Primary Language | Stars | Updated | Description |",
+        "| :--- | :--- | :---: | :---: | :--- |",
+    ]
+    for r in repos:
+        name = r["name"].replace("|", "\\|")
+        url = r["url"]
+        lang = f"`{r['language']}`" if r["language"] and r["language"] != "—" else "—"
+        stars = str(r.get("stars", 0))
+        updated = r.get("pushed_at") or "—"
+        desc = (r.get("description") or "No description added yet.").replace("|", "\\|")
+        lines.append(f"| [**{name}**]({url}) | {lang} | {stars} | `{updated}` | {desc} |")
+
+    lines.append("")
+    lines.append(f"<sub>Auto-updated daily from the GitHub API (`{data['generated_at']}`). Push a new public repo and it appears here automatically.</sub>")
+    return "\n".join(lines)
+
+
+def update_readme_auto_repos(data: dict[str, Any]) -> bool:
+    if not README_PATH.exists():
+        return False
+    raw = README_PATH.read_text(encoding="utf-8")
+    if AUTO_REPOS_START not in raw or AUTO_REPOS_END not in raw:
+        return False
+    block = f"{AUTO_REPOS_START}\n{render_auto_repos_markdown(data)}\n{AUTO_REPOS_END}"
+    pattern = re.compile(
+        re.escape(AUTO_REPOS_START) + r".*?" + re.escape(AUTO_REPOS_END),
+        re.DOTALL,
+    )
+    updated = pattern.sub(lambda _: block, raw, count=1)
+    if updated != raw:
+        README_PATH.write_text(updated, encoding="utf-8")
+        return True
+    return False
+
+
 def main() -> int:
     STATS_DIR.mkdir(parents=True, exist_ok=True)
     generate_snake = "--with-snake" in sys.argv
@@ -684,6 +753,7 @@ def main() -> int:
             return 1
 
     (STATS_DIR / "stats.json").write_text(json.dumps(data, indent=2), encoding="utf-8")
+    readme_updated = update_readme_auto_repos(data)
 
     for theme_name in ("dark", "light"):
         suffix = "" if theme_name == "dark" else "-light"
@@ -706,7 +776,7 @@ def main() -> int:
         f"[ok] Generated stats SVGs for {USERNAME}: "
         f"{data['public_repos']} repos, {data['total_stars']} stars, "
         f"{data['contributions_last_year']} contributions (12m), "
-        f"{len(data['languages'])} languages."
+        f"{len(data['languages'])} languages, readme_updated={readme_updated}."
     )
     return 0
 

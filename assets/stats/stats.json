@@ -1,15 +1,15 @@
 {
   "username": "PanchamPatil",
-  "generated_at": "2026-12-24 08:42 UTC",
+  "generated_at": "2026-12-24 09:10 UTC",
   "member_since": "2023-06-03",
   "member_year": 2023,
-  "public_repos": 5,
-  "own_repos_count": 5,
+  "public_repos": 6,
+  "own_repos_count": 6,
   "followers": 0,
   "following": 0,
   "total_stars": 2,
   "total_forks": 0,
-  "contributions_last_year": 441,
+  "contributions_last_year": 444,
   "active_days": 78,
   "longest_streak": 8,
   "current_streak": 4,
@@ -74,40 +74,45 @@
     {
       "ym": "2026-12",
       "label": "Dec",
-      "count": 41
+      "count": 44
     }
   ],
-  "total_bytes": 6484735,
+  "total_bytes": 6576137,
   "languages": [
     {
       "name": "HTML",
       "bytes": 5760197,
-      "percent": 88.83
+      "percent": 87.59
     },
     {
       "name": "CSS",
       "bytes": 432770,
-      "percent": 6.67
+      "percent": 6.58
     },
     {
       "name": "PHP",
       "bytes": 177566,
-      "percent": 2.74
-    },
-    {
-      "name": "Shell",
-      "bytes": 76268,
-      "percent": 1.18
+      "percent": 2.7
     },
     {
       "name": "Python",
-      "bytes": 31327,
-      "percent": 0.48
+      "bytes": 120585,
+      "percent": 1.83
+    },
+    {
+      "name": "Shell",
+      "bytes": 77135,
+      "percent": 1.17
     },
     {
       "name": "JavaScript",
       "bytes": 6410,
       "percent": 0.1
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 1277,
+      "percent": 0.02
     },
     {
       "name": "Dockerfile",
@@ -116,10 +121,57 @@
     }
   ],
   "primary_languages": {
-    "Python": 1,
+    "Python": 2,
     "Shell": 1,
     "HTML": 1
   },
+  "repos": [
+    {
+      "name": "Agent-Hunter",
+      "url": "https://github.com/PanchamPatil/Agent-Hunter",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-24"
+    },
+    {
+      "name": "Adv-Recon",
+      "url": "https://github.com/PanchamPatil/Adv-Recon",
+      "description": "Advanced Bug Bounty Recon & Scan Framework",
+      "language": "Shell",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-06-25"
+    },
+    {
+      "name": "Pancham-Apexplanet-Internship-Clean",
+      "url": "https://github.com/PanchamPatil/Pancham-Apexplanet-Internship-Clean",
+      "description": "",
+      "language": "\u2014",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-02-24"
+    },
+    {
+      "name": "TCETPHISH",
+      "url": "https://github.com/PanchamPatil/TCETPHISH",
+      "description": "",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2025-03-16"
+    },
+    {
+      "name": "Deploy",
+      "url": "https://github.com/PanchamPatil/Deploy",
+      "description": "",
+      "language": "\u2014",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2024-01-27"
+    }
+  ],
   "days": [
     {
       "date": "2025-12-21",
@@ -1964,7 +2016,7 @@
     {
       "date": "2026-12-24",
       "level": 1,
-      "count": 3
+      "count": 6
     }
   ]
 }

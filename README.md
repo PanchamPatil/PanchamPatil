@@ -99,6 +99,16 @@
 
 <p><sub>Verified public repositories are linked directly below. Ongoing projects without a public release are marked accordingly.</sub></p>
 
+<p align="center">
+  <a href="https://github.com/PanchamPatil/Agent-Hunter">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/agent-hunter.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/agent-hunter-light.svg" />
+      <img width="100%" src="./assets/projects/agent-hunter.svg" alt="Agent-Hunter — Unified Autonomous Security Orchestrator combining oh-my-pi, ARTEX, and Strix" />
+    </picture>
+  </a>
+</p>
+
 <table width="100%">
   <tr>
     <td width="50%" align="center">
@@ -153,6 +163,22 @@
     </td>
   </tr>
 </table>
+
+<br />
+
+<!-- AUTO-REPOS:START -->
+<h4 align="left"><code>// LIVE PUBLIC REPOSITORY INDEX (AUTO-SYNCED)</code></h4>
+
+| Repository | Primary Language | Stars | Updated | Description |
+| :--- | :--- | :---: | :---: | :--- |
+| [**Agent-Hunter**](https://github.com/PanchamPatil/Agent-Hunter) | `Python` | 0 | `2026-12-24` | No description added yet. |
+| [**Adv-Recon**](https://github.com/PanchamPatil/Adv-Recon) | `Shell` | 1 | `2026-06-25` | Advanced Bug Bounty Recon & Scan Framework |
+| [**Pancham-Apexplanet-Internship-Clean**](https://github.com/PanchamPatil/Pancham-Apexplanet-Internship-Clean) | — | 0 | `2026-02-24` | No description added yet. |
+| [**TCETPHISH**](https://github.com/PanchamPatil/TCETPHISH) | `HTML` | 1 | `2025-03-16` | No description added yet. |
+| [**Deploy**](https://github.com/PanchamPatil/Deploy) | — | 0 | `2024-01-27` | No description added yet. |
+
+<sub>Auto-updated daily from the GitHub API (`2026-12-24 09:10 UTC`). Push a new public repo and it appears here automatically.</sub>
+<!-- AUTO-REPOS:END -->
 
 <br />
 
