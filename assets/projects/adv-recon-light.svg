@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="218" viewBox="0 0 530 218" role="img" aria-labelledby="title desc">
+  <title id="title">Adv-Recon — PUBLIC · ACTIVE</title>
+  <desc id="desc">Bug bounty recon &amp; active scanning framework automating subdomains, DNSX, Httpx, Nuclei, JS secrets &amp; reporting.</desc>
+  <defs>
+    <linearGradient id="pj-adv-recon-light-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.72"/>
+      <stop offset="60%" stop-color="#D0D7DE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="528.4" height="216.4" rx="12" fill="#F6F8FA" stroke="url(#pj-adv-recon-light-b)" stroke-width="1.2"/>
+  <rect x="20" y="0.8" width="90" height="2.4" rx="1.2" fill="#0284C7" opacity="0.9"/>
+  <path d="M8,17 L8,8 L17,8 M513,8 L522,8 L522,17 M8,201 L8,210 L17,210 M513,210 L522,210 L522,201" fill="none" stroke="#0284C7" stroke-width="1.35" stroke-opacity="0.45" stroke-linecap="square"/>
+
+  <!-- Icon + Header -->
+  <rect x="22" y="22" width="44" height="44" rx="10" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1"/>
+  <g transform="translate(29,29)"><circle cx="15" cy="15" r="9" fill="none" stroke="#0284C7" stroke-width="1.8"/><circle cx="15" cy="15" r="4.2" fill="none" stroke="#0284C7" stroke-width="1.6"/><path d="M15 3v4M15 23v4M3 15h4M23 15h4" stroke="#0284C7" stroke-width="1.8" stroke-linecap="round"/></g>
+
+  <text x="78" y="34" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.4" letter-spacing="1.2" fill="#0284C7">01 // RECONNAISSANCE FRAMEWORK</text>
+  <text x="78" y="57" font-family="Space Grotesk, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20.5" font-weight="700" fill="#0F172A">Adv-Recon</text>
+
+  <!-- Status Pill -->
+  <rect x="382.0" y="20" width="128.0" height="22" rx="11" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.55" stroke-width="0.95"/>
+  <text x="446.0" y="34.5" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.1" font-weight="700" letter-spacing="0.7" fill="#0284C7">PUBLIC · ACTIVE</text>
+
+  <!-- Description -->
+  <text x="22" y="96" font-family="Space Grotesk, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Bug bounty recon &amp; active scanning framework automating</text>
+  <text x="22" y="116" font-family="Space Grotesk, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">subdomains, DNSX, Httpx, Nuclei, JS secrets &amp; reporting.</text>
+
+  <!-- Tech Stack Tags -->
+  <rect x="22.0" y="138" width="52.0" height="24" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="0.95"/><text x="48.0" y="154" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Shell</text><rect x="81.0" y="138" width="58.8" height="24" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="0.95"/><text x="110.4" y="154" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Nuclei</text><rect x="146.8" y="138" width="52.0" height="24" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="0.95"/><text x="172.8" y="154" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Httpx</text><rect x="205.8" y="138" width="52.0" height="24" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="0.95"/><text x="231.8" y="154" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Naabu</text><rect x="264.8" y="138" width="79.2" height="24" rx="5" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="0.95"/><text x="304.4" y="154" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#475569">Subfinder</text>
+
+  <!-- Footer bar -->
+  <line x1="22" y1="178" x2="508" y2="178" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="22" y="199" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#64748B">github.com/PanchamPatil/Adv-Recon</text>
+  <text x="508" y="199" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6" fill="#0284C7">★ 1  ·  OPEN REPO ↗</text>
+</svg>

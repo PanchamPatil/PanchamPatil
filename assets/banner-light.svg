@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="450" viewBox="0 0 1600 450" role="img" aria-labelledby="title desc">
+  <title id="title">Pancham Patil — Cybersecurity, Penetration Testing, and Application Security</title>
+  <desc id="desc">Animated midnight cybersecurity hero banner featuring Pancham Patil, network topology lines, scanning telemetry beam, and a geometric shield fingerprint emblem.</desc>
+  <defs>
+    <linearGradient id="bn-light-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="55%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <linearGradient id="bn-light-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="60%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="bn-light-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="70%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bn-light-scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#0284C7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.34"/>
+    </linearGradient>
+    <radialGradient id="bn-light-aura-l" cx="18%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bn-light-aura-r" cx="80%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bn-light-shield-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bn-light-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="bn-light-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#E2E8F0" stroke-width="0.9" stroke-opacity="0.62"/>
+      <animateTransform attributeName="patternTransform" type="translate" from="0 0" to="48 48" dur="22s" repeatCount="indefinite"/>
+    </pattern>
+    <clipPath id="bn-light-clip">
+      <rect x="1" y="1" width="1598" height="448" rx="18"/>
+    </clipPath>
+    <style>
+      .spin-slow { animation: bn-light-cw 28s linear infinite; transform-origin: 0px 0px; }
+      .spin-rev { animation: bn-light-ccw 20s linear infinite; transform-origin: 0px 0px; }
+      .cursor { animation: bn-light-blink 1.05s steps(1, end) infinite; }
+      .pulse { animation: bn-light-pulse 2.4s ease-in-out infinite; }
+      .scanline { animation: bn-light-scan 7.5s linear infinite; }
+      @keyframes bn-light-cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes bn-light-ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes bn-light-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes bn-light-pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes bn-light-scan { 0% { transform: translateY(-90px); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateY(490px); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .spin-slow, .spin-rev, .cursor, .pulse, .scanline { animation: none !important; }
+        .cursor { opacity: 1 !important; }
+        .scanline, .anim { display: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#bn-light-clip)">
+    <!-- Base canvas -->
+    <rect width="1600" height="450" fill="url(#bn-light-bg)"/>
+    <rect width="1600" height="450" fill="url(#bn-light-grid)"/>
+    <rect width="1600" height="450" fill="url(#bn-light-aura-l)"/>
+    <rect width="1600" height="450" fill="url(#bn-light-aura-r)"/>
+
+    <!-- Subtle scanning beam -->
+    <rect class="scanline" x="0" y="0" width="1600" height="64" fill="url(#bn-light-scan)"/>
+
+    <!-- Network constellation & particles -->
+    <g><line x1="820" y1="92" x2="930" y2="152" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="4.5s" begin="0.00s" repeatCount="indefinite"/></line><line x1="820" y1="92" x2="985" y2="68" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="5.4s" begin="0.45s" repeatCount="indefinite"/></line><line x1="930" y1="152" x2="985" y2="68" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="6.3s" begin="0.90s" repeatCount="indefinite"/></line><line x1="930" y1="152" x2="1045" y2="224" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="7.2s" begin="1.35s" repeatCount="indefinite"/></line><line x1="930" y1="152" x2="910" y2="310" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="8.1s" begin="1.80s" repeatCount="indefinite"/></line><line x1="1045" y1="224" x2="910" y2="310" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="4.5s" begin="2.25s" repeatCount="indefinite"/></line><line x1="1045" y1="224" x2="1130" y2="118" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="5.4s" begin="2.70s" repeatCount="indefinite"/></line><line x1="985" y1="68" x2="1130" y2="118" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="6.3s" begin="3.15s" repeatCount="indefinite"/></line><line x1="910" y1="310" x2="1020" y2="376" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="7.2s" begin="3.60s" repeatCount="indefinite"/></line><line x1="1020" y1="376" x2="1148" y2="336" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="8.1s" begin="0.05s" repeatCount="indefinite"/></line><line x1="1045" y1="224" x2="1148" y2="336" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="4.5s" begin="0.50s" repeatCount="indefinite"/></line><line x1="910" y1="310" x2="760" y2="368" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="5.4s" begin="0.95s" repeatCount="indefinite"/></line><line x1="1020" y1="376" x2="760" y2="368" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="6.3s" begin="1.40s" repeatCount="indefinite"/></line><line x1="1130" y1="118" x2="1430" y2="98" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="7.2s" begin="1.85s" repeatCount="indefinite"/></line><line x1="1430" y1="98" x2="1495" y2="198" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="8.1s" begin="2.30s" repeatCount="indefinite"/></line><line x1="1495" y1="198" x2="1465" y2="342" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="4.5s" begin="2.75s" repeatCount="indefinite"/></line><line x1="1495" y1="198" x2="1538" y2="286" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="5.4s" begin="3.20s" repeatCount="indefinite"/></line><line x1="1465" y1="342" x2="1538" y2="286" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="6.3s" begin="3.65s" repeatCount="indefinite"/></line><line x1="1465" y1="342" x2="1388" y2="392" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="7.2s" begin="0.10s" repeatCount="indefinite"/></line><line x1="1148" y1="336" x2="1388" y2="392" stroke="#7C3AED" stroke-opacity="0.22" stroke-width="1"><animate attributeName="stroke-opacity" values="0.14;0.42;0.14" dur="8.1s" begin="0.55s" repeatCount="indefinite"/></line><line x1="1130" y1="118" x2="1290" y2="120" stroke="#0284C7" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 5"/><circle r="2.2" fill="#0284C7" opacity="0.9" class="anim"><animateMotion dur="3.4s" begin="0.0s" repeatCount="indefinite" path="M1130,118 L1290,120"/></circle><line x1="1045" y1="224" x2="1190" y2="225" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 5"/><circle r="2.2" fill="#7C3AED" opacity="0.9" class="anim"><animateMotion dur="4.0s" begin="0.5s" repeatCount="indefinite" path="M1045,224 L1190,225"/></circle><line x1="1148" y1="336" x2="1215" y2="310" stroke="#0284C7" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 5"/><circle r="2.2" fill="#0284C7" opacity="0.9" class="anim"><animateMotion dur="4.6s" begin="1.0s" repeatCount="indefinite" path="M1148,336 L1215,310"/></circle><line x1="1430" y1="98" x2="1375" y2="155" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 5"/><circle r="2.2" fill="#7C3AED" opacity="0.9" class="anim"><animateMotion dur="5.2s" begin="1.5s" repeatCount="indefinite" path="M1430,98 L1375,155"/></circle><line x1="1495" y1="198" x2="1395" y2="225" stroke="#0284C7" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 5"/><circle r="2.2" fill="#0284C7" opacity="0.9" class="anim"><animateMotion dur="5.8s" begin="2.0s" repeatCount="indefinite" path="M1495,198 L1395,225"/></circle><line x1="1465" y1="342" x2="1368" y2="305" stroke="#7C3AED" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 5"/><circle r="2.2" fill="#7C3AED" opacity="0.9" class="anim"><animateMotion dur="6.4s" begin="2.5s" repeatCount="indefinite" path="M1465,342 L1368,305"/></circle></g>
+    <g><circle cx="820" cy="92" r="7.2" fill="#0284C7" opacity="0.14"><animate attributeName="r" values="5.4;9.0;5.4" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="820" cy="92" r="3.0" fill="#0284C7" opacity="0.92"/><circle cx="930" cy="152" r="9.6" fill="#7C3AED" opacity="0.14"><animate attributeName="r" values="7.2;12.0;7.2" dur="4.0s" repeatCount="indefinite"/></circle><circle cx="930" cy="152" r="4.0" fill="#7C3AED" opacity="0.92"/><circle cx="985" cy="68" r="6.2" fill="#0284C7" opacity="0.14"><animate attributeName="r" values="4.7;7.8;4.7" dur="4.8s" repeatCount="indefinite"/></circle><circle cx="985" cy="68" r="2.6" fill="#0284C7" opacity="0.92"/><circle cx="1045" cy="224" r="7.7" fill="#0284C7" opacity="0.14"><animate attributeName="r" values="5.8;9.6;5.8" dur="5.6s" repeatCount="indefinite"/></circle><circle cx="1045" cy="224" r="3.2" fill="#0284C7" opacity="0.92"/><circle cx="910" cy="310" r="8.6" fill="#7C3AED" opacity="0.14"><animate attributeName="r" values="6.5;10.8;6.5" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="910" cy="310" r="3.6" fill="#7C3AED" opacity="0.92"/><circle cx="1020" cy="376" r="6.7" fill="#0284C7" opacity="0.14"><animate attributeName="r" values="5.0;8.4;5.0" dur="4.0s" repeatCount="indefinite"/></circle><circle cx="1020" cy="376" r="2.8" fill="#0284C7" opacity="0.92"/><circle cx="1130" cy="118" r="8.2" fill="#7C3AED" opacity="0.14"><animate attributeName="r" values="6.1;10.2;6.1" dur="4.8s" repeatCount="indefinite"/></circle><circle cx="1130" cy="118" r="3.4" fill="#7C3AED" opacity="0.92"/><circle cx="1148" cy="336" r="7.2" fill="#0284C7" opacity="0.14"><animate attributeName="r" values="5.4;9.0;5.4" dur="5.6s" repeatCount="indefinite"/></circle><circle cx="1148" cy="336" r="3.0" fill="#0284C7" opacity="0.92"/><circle cx="1430" cy="98" r="7.7" fill="#0284C7" opacity="0.14"><animate attributeName="r" values="5.8;9.6;5.8" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="1430" cy="98" r="3.2" fill="#0284C7" opacity="0.92"/><circle cx="1495" cy="198" r="10.1" fill="#7C3AED" opacity="0.14"><animate attributeName="r" values="7.6;12.6;7.6" dur="4.0s" repeatCount="indefinite"/></circle><circle cx="1495" cy="198" r="4.2" fill="#7C3AED" opacity="0.92"/><circle cx="1465" cy="342" r="8.2" fill="#0284C7" opacity="0.14"><animate attributeName="r" values="6.1;10.2;6.1" dur="4.8s" repeatCount="indefinite"/></circle><circle cx="1465" cy="342" r="3.4" fill="#0284C7" opacity="0.92"/><circle cx="1538" cy="286" r="6.2" fill="#EA580C" opacity="0.14"><animate attributeName="r" values="4.7;7.8;4.7" dur="5.6s" repeatCount="indefinite"/></circle><circle cx="1538" cy="286" r="2.6" fill="#EA580C" opacity="0.92"/><circle cx="760" cy="368" r="5.8" fill="#7C3AED" opacity="0.14"><animate attributeName="r" values="4.3;7.2;4.3" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="760" cy="368" r="2.4" fill="#7C3AED" opacity="0.92"/><circle cx="1388" cy="392" r="6.2" fill="#7C3AED" opacity="0.14"><animate attributeName="r" values="4.7;7.8;4.7" dur="4.0s" repeatCount="indefinite"/></circle><circle cx="1388" cy="392" r="2.6" fill="#7C3AED" opacity="0.92"/></g>
+    <g><circle cx="160" cy="110" r="1.5" fill="#0284C7" opacity="0.45" class="anim"><animate attributeName="cy" values="110;88;110" dur="9s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="9s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="320" cy="380" r="1.3" fill="#7C3AED" opacity="0.45" class="anim"><animate attributeName="cy" values="380;358;380" dur="11s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="11s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="540" cy="88" r="1.7" fill="#EA580C" opacity="0.45" class="anim"><animate attributeName="cy" values="88;66;88" dur="10s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="10s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="670" cy="330" r="1.4" fill="#0284C7" opacity="0.45" class="anim"><animate attributeName="cy" values="330;308;330" dur="8s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="8s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="740" cy="170" r="1.8" fill="#7C3AED" opacity="0.45" class="anim"><animate attributeName="cy" values="170;148;170" dur="12s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="12s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="860" cy="260" r="1.2" fill="#EA580C" opacity="0.45" class="anim"><animate attributeName="cy" values="260;238;260" dur="9.5s" begin="3.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="9.5s" begin="3.0s" repeatCount="indefinite"/></circle><circle cx="1090" cy="62" r="1.5" fill="#0284C7" opacity="0.45" class="anim"><animate attributeName="cy" values="62;40;62" dur="11.5s" begin="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="11.5s" begin="3.6s" repeatCount="indefinite"/></circle><circle cx="1210" cy="405" r="1.4" fill="#7C3AED" opacity="0.45" class="anim"><animate attributeName="cy" values="405;383;405" dur="8.5s" begin="4.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="8.5s" begin="4.2s" repeatCount="indefinite"/></circle><circle cx="1340" cy="60" r="1.6" fill="#EA580C" opacity="0.45" class="anim"><animate attributeName="cy" values="60;38;60" dur="10.5s" begin="4.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="10.5s" begin="4.8s" repeatCount="indefinite"/></circle><circle cx="1540" cy="120" r="1.5" fill="#0284C7" opacity="0.45" class="anim"><animate attributeName="cy" values="120;98;120" dur="9s" begin="5.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="9s" begin="5.4s" repeatCount="indefinite"/></circle><circle cx="150" cy="340" r="1.2" fill="#7C3AED" opacity="0.45" class="anim"><animate attributeName="cy" values="340;318;340" dur="13s" begin="6.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="13s" begin="6.0s" repeatCount="indefinite"/></circle><circle cx="450" cy="412" r="1.3" fill="#EA580C" opacity="0.45" class="anim"><animate attributeName="cy" values="412;390;412" dur="10s" begin="6.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="10s" begin="6.6s" repeatCount="indefinite"/></circle></g>
+
+    <!-- Subtle left vignette for crisp heading legibility -->
+    <linearGradient id="bn-light-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F1F5F9" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <rect width="1080" height="450" fill="url(#bn-light-fade)"/>
+
+    <!-- Top HUD bar -->
+    <g transform="translate(84,48)">
+      <circle class="pulse" cx="5" cy="0" r="3.8" fill="#059669"/>
+      <text x="17" y="4" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.6" fill="#475569">STATUS: <tspan fill="#059669">OPEN TO OPPORTUNITIES</tspan>  ·  SYS.ID: <tspan fill="#0F172A">PANCHAMPATIL</tspan>  ·  INDIA</text>
+      <text x="1432" y="4" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#64748B">B.E. CYBERSECURITY  //  SEC-INTEL</text>
+      <line x1="0" y1="20" x2="1432" y2="20" stroke="#D0D7DE" stroke-opacity="0.55" stroke-width="1"/>
+    </g>
+
+    <!-- Hero Typography -->
+    <g transform="translate(84,132)">
+      <text x="2" y="0" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="2.4" fill="#0284C7">&gt; INIT // CYBERSECURITY PORTFOLIO</text>
+      <text x="-2" y="88" font-family="Space Grotesk, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="2.5" fill="#0F172A">PANCHAM PATIL</text>
+      <rect x="0" y="109" width="520" height="3.2" rx="1.6" fill="url(#bn-light-bar)"/>
+      <text x="2" y="156" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="500" letter-spacing="0.6" fill="#475569">
+        <tspan fill="#0F172A">Cybersecurity</tspan>
+        <tspan fill="#7C3AED">  |  </tspan>
+        <tspan fill="#0F172A">Penetration Testing</tspan>
+        <tspan fill="#7C3AED">  |  </tspan>
+        <tspan fill="#0284C7">AppSec</tspan>
+      </text>
+      <!-- Smooth blinking terminal cursor right after AppSec -->
+      <rect class="cursor" x="572" y="137" width="12" height="24" rx="1.5" fill="#0284C7" filter="url(#bn-light-glow)"/>
+    </g>
+
+    <!-- Credential & milestone chips -->
+    <g transform="translate(84,330)"><rect width="78" height="30" rx="6" fill="#E0F2FE" stroke="#0284C7" stroke-opacity="0.65" stroke-width="1"/><circle cx="14" cy="15" r="3" fill="#0284C7"/><text x="25" y="19.5" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.9" fill="#0284C7">CPENT</text></g><g transform="translate(174,330)"><rect width="78" height="30" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-opacity="0.38" stroke-width="1"/><rect x="11" y="13" width="5" height="4" rx="1" fill="#7C3AED" opacity="0.85"/><text x="25" y="19.5" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.9" fill="#7C3AED">eJPT</text></g><g transform="translate(264,330)"><rect width="78" height="30" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-opacity="0.38" stroke-width="1"/><rect x="11" y="13" width="5" height="4" rx="1" fill="#7C3AED" opacity="0.85"/><text x="25" y="19.5" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.9" fill="#7C3AED">ICCA</text></g><g transform="translate(354,330)"><rect width="194" height="30" rx="6" fill="#FFEDD5" stroke="#EA580C" stroke-opacity="0.38" stroke-width="1"/><rect x="11" y="13" width="5" height="4" rx="1" fill="#EA580C" opacity="0.85"/><text x="25" y="19.5" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="0.9" fill="#EA580C">PENTATHON 2025  #48</text></g>
+
+    <!-- Shield & fingerprint emblem -->
+    
+  <g transform="translate(1290,228)">
+    <!-- Soft outer aura -->
+    <circle r="138" fill="url(#bn-light-shield-aura)"/>
+    <!-- Outer rotating telemetry ring -->
+    <g class="spin-slow">
+      <circle r="126" fill="none" stroke="#0284C7" stroke-width="1.2" stroke-opacity="0.32" stroke-dasharray="18 14 4 14"/>
+      <circle cx="0" cy="-126" r="3.2" fill="#0284C7"/>
+      <circle cx="0" cy="126" r="2.6" fill="#7C3AED"/>
+    </g>
+    <!-- Inner counter-rotating ring -->
+    <g class="spin-rev">
+      <circle r="102" fill="none" stroke="#7C3AED" stroke-width="1.3" stroke-opacity="0.42" stroke-dasharray="48 18 10 18"/>
+      <circle cx="102" cy="0" r="2.5" fill="#EA580C"/>
+    </g>
+    <!-- Static compass ticks -->
+    <g stroke="#475569" stroke-opacity="0.35" stroke-width="1.1">
+      <line x1="0" y1="-142" x2="0" y2="-132"/><line x1="0" y1="132" x2="0" y2="142"/>
+      <line x1="-142" y1="0" x2="-132" y2="0"/><line x1="132" y1="0" x2="142" y2="0"/>
+    </g>
+    <!-- Hexagon frame -->
+    <polygon points="0,-82 71,-41 71,41 0,82 -71,41 -71,-41" fill="#F6F8FA" fill-opacity="0.72" stroke="#D0D7DE" stroke-width="1.2"/>
+    <!-- Shield silhouette -->
+    <path d="M0,-62 L49,-42 L49,2 C49,33 27,54 0,66 C-27,54 -49,33 -49,2 L-49,-42 Z"
+          fill="#F1F5F9" fill-opacity="0.92" stroke="url(#bn-light-accent)" stroke-width="2.6" stroke-linejoin="round" filter="url(#bn-light-glow)"/>
+    <path d="M0,-52 L40,-35 L40,2 C40,27 22,45 0,55 C-22,45 -40,27 -40,2 L-40,-35 Z"
+          fill="none" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1"/>
+    <!-- Biometric fingerprint ridges inside shield -->
+    <g fill="none" stroke-linecap="round" stroke-width="2.1">
+      <path d="M-22,-10 C-22,-28 22,-28 22,-10 C22,8 17,24 6,35" stroke="#7C3AED" stroke-opacity="0.75">
+        <animate attributeName="stroke-opacity" values="0.45;0.95;0.45" dur="4.2s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-15,-9 C-15,-20 15,-20 15,-9 C15,6 10,20 -1,31" stroke="#0284C7" stroke-opacity="0.9">
+        <animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="3.6s" begin="0.4s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-8,-8 C-8,-13 8,-13 8,-8 C8,5 4,16 -5,24" stroke="#0284C7" stroke-opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="3.2s" begin="0.8s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-2,-6 C-2,4 -6,13 -12,18" stroke="#EA580C" stroke-opacity="0.85"/>
+      <path d="M-22,4 C-22,14 -19,22 -14,29" stroke="#0284C7" stroke-opacity="0.6"/>
+      <path d="M24,6 C24,17 19,27 12,35" stroke="#7C3AED" stroke-opacity="0.55"/>
+    </g>
+    <!-- Micro telemetry readouts around emblem -->
+    <text x="0" y="156" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#475569">DEFENSE · OFFENSE · AUTOMATION</text>
+    <text x="0" y="-150" text-anchor="middle" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" letter-spacing="1.8" fill="#0284C7">[ SEC_CORE // ACTIVE ]</text>
+  </g>
+
+    <!-- Bottom ruler line -->
+    <g transform="translate(84,412)">
+      <line x1="0" y1="0" x2="1432" y2="0" stroke="#D0D7DE" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="0" y="17" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#64748B">// OFFENSIVE RESEARCH  ·  SECURITY AUTOMATION  ·  DETECTION ENGINEERING</text>
+      <text x="1432" y="17" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#64748B">2026 // MIDNIGHT EDITION</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border + HUD corners -->
+  <rect x="1" y="1" width="1598" height="448" rx="18" fill="none" stroke="url(#bn-light-accent)" stroke-opacity="0.5" stroke-width="1.5"/>
+  <path d="M14,34 L14,14 L34,14 M1566,14 L1586,14 L1586,34 M14,416 L14,436 L34,436 M1566,436 L1586,436 L1586,416" fill="none" stroke="#0284C7" stroke-width="1.35" stroke-opacity="0.85" stroke-linecap="square"/>
+</svg>

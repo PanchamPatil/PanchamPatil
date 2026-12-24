@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="52" viewBox="0 0 216 52" role="img" aria-label="GitHub">
+  <defs>
+    <linearGradient id="btn-github-dark-g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.8" y="0.8" width="214.4" height="50.4" rx="10" fill="#161B22" stroke="url(#btn-github-dark-g)" stroke-width="1.2"/>
+  <g transform="translate(15,14)"><path d="M12 3a9 9 0 0 0-2.85 17.54c.45.08.62-.2.62-.43v-1.5c-2.5.54-3.03-1.2-3.03-1.2-.4-1.03-1-1.3-1-1.3-.8-.55.06-.54.06-.54.9.06 1.37.92 1.37.92.8 1.36 2.1.97 2.6.74.08-.58.31-.97.57-1.2-2-.22-4.1-1-4.1-4.44 0-.98.35-1.78.92-2.4-.1-.23-.4-1.15.08-2.38 0 0 .75-.24 2.46.92a8.5 8.5 0 0 1 4.48 0c1.7-1.16 2.46-.92 2.46-.92.48 1.23.18 2.15.08 2.38.58.62.92 1.42.92 2.4 0 3.45-2.1 4.21-4.1 4.43.32.28.61.82.61 1.66v2.46c0 .24.16.52.62.43A9 9 0 0 0 12 3Z" fill="#8B5CF6"/></g>
+  <text x="50" y="24" font-family="Space Grotesk, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F0F6FC">GitHub</text>
+  <text x="50" y="40" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.6" fill="#8B949E">@PanchamPatil</text>
+  <text x="200" y="30" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#8B5CF6">↗</text>
+</svg>

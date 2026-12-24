@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="72" viewBox="0 0 1080 72" role="img" aria-labelledby="title desc">
+  <title id="title">Pancham Patil Animated Introduction</title>
+  <desc id="desc">Rotating introduction: Exploring the world of cybersecurity. | Building security automation tools. | Researching application security. | Learning how attacks become detections. | Turning curiosity into practical security.</desc>
+  <defs>
+    <clipPath id="typ-dark-cp0"><rect class="line-0" x="236" y="12" width="394.3" height="48"/></clipPath><clipPath id="typ-dark-cp1"><rect class="line-1" x="236" y="12" width="0.0" height="48"/></clipPath><clipPath id="typ-dark-cp2"><rect class="line-2" x="236" y="12" width="0.0" height="48"/></clipPath><clipPath id="typ-dark-cp3"><rect class="line-3" x="236" y="12" width="0.0" height="48"/></clipPath><clipPath id="typ-dark-cp4"><rect class="line-4" x="236" y="12" width="0.0" height="48"/></clipPath>
+    <linearGradient id="typ-dark-edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#30363D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.7"/>
+    </linearGradient>
+    <style>
+      @keyframes typ-dark-c0 {0%, 0.00% { width: 0px; }5.20%, 14.80% { width: 394.3px; }18.20%, 100% { width: 0px; }}.line-0 { animation: typ-dark-c0 25.0s linear infinite; } @keyframes typ-dark-v0 { 0%, 18.35% { opacity: 1; } 18.40%, 100% { opacity: 0; } } .vis-0 { animation: typ-dark-v0 25.0s linear infinite; } @keyframes typ-dark-c1 {0%, 20.00% { width: 0px; }25.20%, 34.80% { width: 373.9px; }38.20%, 100% { width: 0px; }}.line-1 { animation: typ-dark-c1 25.0s linear infinite; } @keyframes typ-dark-v1 { 0%, 19.95% { opacity: 0; } 20.00%, 38.35% { opacity: 1; } 38.40%, 100% { opacity: 0; } } .vis-1 { animation: typ-dark-v1 25.0s linear infinite; } @keyframes typ-dark-c2 {0%, 40.00% { width: 0px; }45.20%, 54.80% { width: 353.6px; }58.20%, 100% { width: 0px; }}.line-2 { animation: typ-dark-c2 25.0s linear infinite; } @keyframes typ-dark-v2 { 0%, 39.95% { opacity: 0; } 40.00%, 58.35% { opacity: 1; } 58.40%, 100% { opacity: 0; } } .vis-2 { animation: typ-dark-v2 25.0s linear infinite; } @keyframes typ-dark-c3 {0%, 60.00% { width: 0px; }65.20%, 74.80% { width: 414.6px; }78.20%, 100% { width: 0px; }}.line-3 { animation: typ-dark-c3 25.0s linear infinite; } @keyframes typ-dark-v3 { 0%, 59.95% { opacity: 0; } 60.00%, 78.35% { opacity: 1; } 78.40%, 100% { opacity: 0; } } .vis-3 { animation: typ-dark-v3 25.0s linear infinite; } @keyframes typ-dark-c4 {0%, 80.00% { width: 0px; }85.20%, 94.80% { width: 445.1px; }98.20%, 100% { width: 0px; }}.line-4 { animation: typ-dark-c4 25.0s linear infinite; } @keyframes typ-dark-v4 { 0%, 79.95% { opacity: 0; } 80.00%, 98.35% { opacity: 1; } 98.40%, 100% { opacity: 0; } } .vis-4 { animation: typ-dark-v4 25.0s linear infinite; } @keyframes typ-dark-cur { 0.00% { transform: translateX(0px); } 5.20%, 14.80% { transform: translateX(380.3px); } 18.20%, 19.95% { transform: translateX(0px); } 20.00% { transform: translateX(0px); } 25.20%, 34.80% { transform: translateX(359.9px); } 38.20%, 39.95% { transform: translateX(0px); } 40.00% { transform: translateX(0px); } 45.20%, 54.80% { transform: translateX(339.6px); } 58.20%, 59.95% { transform: translateX(0px); } 60.00% { transform: translateX(0px); } 65.20%, 74.80% { transform: translateX(400.6px); } 78.20%, 79.95% { transform: translateX(0px); } 80.00% { transform: translateX(0px); } 85.20%, 94.80% { transform: translateX(431.1px); } 98.20%, 99.95% { transform: translateX(0px); } } .cur-move { animation: typ-dark-cur 25.0s linear infinite; } @keyframes typ-dark-blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } } .cur-blink { animation: typ-dark-blink 0.85s steps(1, end) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .line-0, .line-1, .line-2, .line-3, .line-4,
+        .vis-0, .vis-1, .vis-2, .vis-3, .vis-4,
+        .cur-move, .cur-blink { animation: none !important; }
+        .vis-0 { opacity: 1 !important; }
+        .vis-1, .vis-2, .vis-3, .vis-4 { opacity: 0 !important; }
+        .line-0 { width: 394.3px !important; }
+        .cur-move { transform: translateX(380.3px) !important; }
+        .cur-blink { opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="1078.5" height="70.5" rx="12" fill="#161B22" stroke="url(#typ-dark-edge)" stroke-width="1.2"/>
+  <rect x="0.75" y="18" width="3.2" height="36" rx="1.6" fill="#00E5FF"/>
+  <text x="28" y="43" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="600"><tspan fill="#00E5FF">pancham</tspan><tspan fill="#6E7681">@</tspan><tspan fill="#8B5CF6">security</tspan><tspan fill="#8B949E">:~$</tspan></text>
+  <g class="vis-0" clip-path="url(#typ-dark-cp0)"><text x="236" y="43" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="500" fill="#F0F6FC">Exploring the world of cybersecurity.</text></g><g class="vis-1" clip-path="url(#typ-dark-cp1)"><text x="236" y="43" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="500" fill="#F0F6FC">Building security automation tools.</text></g><g class="vis-2" clip-path="url(#typ-dark-cp2)"><text x="236" y="43" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="500" fill="#F0F6FC">Researching application security.</text></g><g class="vis-3" clip-path="url(#typ-dark-cp3)"><text x="236" y="43" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="500" fill="#F0F6FC">Learning how attacks become detections.</text></g><g class="vis-4" clip-path="url(#typ-dark-cp4)"><text x="236" y="43" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18.5" font-weight="500" fill="#F0F6FC">Turning curiosity into practical security.</text></g>
+  <g class="cur-move">
+    <rect class="cur-blink" x="236" y="26" width="9.5" height="22" rx="1.5" fill="#00E5FF"/>
+  </g>
+  <text x="1054" y="40" text-anchor="end" font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#6E7681">LIVE // INTRO</text>
+</svg>
